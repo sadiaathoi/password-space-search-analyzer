@@ -13,7 +13,13 @@
 | Programming Language | C |
 
 ---
+## Group Members
 
+| Name | Student ID |
+|---|---|
+| Tasnia Hossain | 2121480642 |
+| Sadia Anjum Sheikh Athoi | 2521922642 |
+| Mahiraj Promo | 2622117042 |
 ## Project Overview
 
 The **Password Space Search Analyzer** is a C programming project that demonstrates how Discrete Mathematics can be applied to password security.
@@ -153,22 +159,6 @@ password_analyzer.exe
 - Average brute-force time depends on an assumed guessing rate of 10 billion guesses per second.
 - Strength classifications are educational thresholds, not official security certifications.
 - Predefined policy comparisons are illustrative scenarios rather than universal security recommendations.
-
-## Group Members
-
-| Name | Student ID |
-|---|---|
-| Tasnia Hossain | 2121480642 |
-| Sadia Anjum Sheikh Athoi | 2521922642 |
-| Mahiraj Promo | 2622117042 |
-
-## Academic Information
-
- 
-**University:** North South University  
-**Course:** CSE173 – Discrete Mathematics  
-**Section:** 4  
-**Group:** 8
 
 ---
 
