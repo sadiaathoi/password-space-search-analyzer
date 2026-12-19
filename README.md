@@ -164,7 +164,7 @@ password_analyzer.exe
 
 ## Academic Information
 
-**Department:** Computer Science and Engineering  
+ 
 **University:** North South University  
 **Course:** CSE173 – Discrete Mathematics  
 **Section:** 4  
