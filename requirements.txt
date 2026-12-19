@@ -1,49 +1,20 @@
-PASSWORD SPACE SEARCH ANALYZER Project Requirements Course: CSE173 -
-Discrete Mathematics
+ # Password Space Search Analyzer
+# Project Requirements
 
-1.  PROGRAMMING LANGUAGE
+Compiler:
+- GCC (GNU Compiler Collection)
 
--   C
+Language:
+- C (C11 standard)
 
-2.  COMPILER
+Libraries:
+- stdio.h (input/output)
+- stdlib.h (standard utilities)
+- string.h (string handling)
+- ctype.h (character classification)
+- math.h (mathematical calculations)
 
--   GCC (recommended)
--   Any C compiler compatible with standard C libraries
+Build Tool:
+- GCC compiler
 
-3.  REQUIRED C LIBRARIES
-
--   stdio.h
--   string.h
--   ctype.h
--   math.h
-
-4.  DEVELOPMENT ENVIRONMENT
-
--   Visual Studio Code, Code::Blocks, or any text editor/IDE that
-    supports C
--   A terminal or command prompt to compile and run the program
-
-5.  HARDWARE REQUIREMENTS
-
--   Desktop computer or laptop
--   Keyboard
--   Basic processor and RAM capable of running a C compiler
-
-6.  OPERATING SYSTEM
-
--   Windows, Linux, or another operating system with a compatible C
-    compiler
-
-7.  COMPILATION If using GCC, compile the program with: gcc main.c -o
-    password_analyzer -lm
-
-Run on Windows: password_analyzer.exe
-
-Run on Linux: ./password_analyzer
-
-8.  NOTES
-
--   This is a C project and does not require Python packages or a Python
-    virtual environment.
--   The -lm option links the math library when required by the compiler.
--   Replace main.c with the actual C source filename if it is different.
+No external libraries are required.
