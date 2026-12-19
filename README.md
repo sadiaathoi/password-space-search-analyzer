@@ -165,5 +165,3 @@ password_analyzer.exe
 ## Conclusion
 
 The Password Space Search Analyzer demonstrates the relationship between Discrete Mathematics and practical password security. By applying counting principles, mathematical calculations, and C programming concepts, the project provides an educational understanding of how password length and character-set size influence theoretical password search spaces.
-
-**This project was developed for academic purposes as part of the CSE173 Discrete Mathematics course.**
